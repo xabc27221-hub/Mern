@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Convertor</title>
+    <link rel="stylesheet" href="TempConvertor.css">
+</head>
+<body>
+    <div id="outcont" class="container">
+        <h2 id="des">Temperature Convertor:</h2>
+        <input type="number" id="tb" value="0"> <br> <br>
+
+        <div id="incont" class="container">
+            <br>
+            <input type="radio" id="k-c" name="convert">
+            <label for="k-c">Kelvin > Celsius</label><br>
+
+            <input type="radio" id="c-k" name="convert">
+            <label for="c-k">Celsius > Kelvin</label><br>
+
+            <input type="radio" id="k-f" name="convert">
+            <label for="k-f">Kelvin > Fahrenheit</label><br>
+
+            <input type="radio" id="f-k" name="convert">
+            <label for="f-k">Fahrenheit > Kelvin</label><br>
+
+            <input type="radio" id="c-f" name="convert">
+            <label for="c-f">Celsius > Fahrenheit</label><br>
+
+            <input type="radio" id="f-c" name="convert">
+            <label for="f-c">Fahrenheit > Celsius</label> 
+            <br><br>
+        </div><br>
+
+        <input type="submit" id="smt"> <br>
+
+        <h3 id="res"></h3>
+
+    </div>
+    <script src="TempConvertor.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+#lb{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+    font-family: helvetica;
+}
+.buttons{
+    padding: 6px 10px;
+    color: white;
+    background-color: rgb(12, 12, 12);
+    border-radius: 10px;
+    font-size: 1.5em;
+    /* transition: background-color 0.25s; */
+}
+#cont{
+    display: block;
+    text-align: center;
+}
+.buttons:hover{
+    color: black;
+    background-color: rgb(247, 247, 247);
+    cursor: pointer;
+}
